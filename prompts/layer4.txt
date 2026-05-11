@@ -1,0 +1,9 @@
+Critically evaluate both sides of {topic}.
+
+Provide:
+- Weaknesses
+- Missing variables
+- Bias detection
+
+Output: Implication + Analysis
+

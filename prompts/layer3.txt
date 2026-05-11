@@ -1,0 +1,7 @@
+Challenge the previous argument on {topic}.
+
+Provide:
+- Strong counterarguments
+- Tactical cricket reasoning
+
+Output: Balance

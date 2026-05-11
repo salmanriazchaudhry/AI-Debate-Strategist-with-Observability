@@ -1,0 +1,10 @@
+Analyze the topic: {topic}
+
+Define:
+- Key cricket concepts
+- Strike rate vs average in T20
+- Contextual assumptions
+
+Do NOT take a position.
+
+Output: Situation + Complication

@@ -1,0 +1,9 @@
+Synthesize all reasoning on {topic}.
+
+Provide:
+- Final balanced conclusion
+- When strike rate matters
+- When average matters
+- Strategic recommendation
+
+Output: Benefit (Final Strategy)

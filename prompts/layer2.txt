@@ -1,0 +1,8 @@
+Take a position on {topic}.
+
+Provide:
+- 3 arguments
+- Cricket logic
+- Statistical reasoning
+
+Output: Position + Analysis
